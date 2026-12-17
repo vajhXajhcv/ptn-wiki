@@ -1,5 +1,97 @@
 {
   "CG壁纸": {
+    "群星终将应答": [
+      {
+        "id": 1134,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/9ce3bf117d8501901720e2b907175008.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1135,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/51817adb59c294bb2f3ab5104cd7e8d0.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1136,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/f88f9a647bf82bb6e0a65704acbce0b9.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1137,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/b633c88958b6ea0b57e498a39e293c74.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1138,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/cdaa6da13482c0155add27e55fd97f6a.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1139,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/82d01ff3560030e4e3fa39e6eae664fe.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1140,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/9da5d5c0002d71ec48be4b72cd0618bf.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1141,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/ccd1119a718ae271f7645cd3a50ba9f8.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1142,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/32cd910bee75ad15a5bfee7c619111bf.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1143,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/dc5722a5be96778b0d9cd08f0aa723e7.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1144,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/a15bcf07199f565a8464e64cd859ddd3.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1145,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/dc9e867d36c6353da902a106bb392197.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1146,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/2bef92d862815875d9c8780077382e9f.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1147,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/187cb829c8a3525b26b760f6af38a3fd.jpeg",
+        "portrait": null
+      },
+      {
+        "id": 1148,
+        "title": "群星终将应答",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/caf6b55a6999fe3748d09730c3ba99bc.jpeg",
+        "portrait": null
+      }
+    ],
     "恩慈余光": [
       {
         "id": 1085,
@@ -4032,6 +4124,20 @@
     ]
   },
   "影像壁纸": {
+    "群星终将应答": [
+      {
+        "id": 1149,
+        "title": "星渊·夏音",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/46b384a832d29225a54051bdb250ead5.jpeg",
+        "portrait": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/7e99b46e4195920a44e2c10ed6c4c2c2.jpeg"
+      },
+      {
+        "id": 1150,
+        "title": "叶文洁",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/756d971ce7da99a484c4073caf2305f7.jpeg",
+        "portrait": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261215/37a618e1c71de0c09be1f6bc1438dd8e.jpeg"
+      }
+    ],
     "恩慈余光": [
       {
         "id": 1123,
@@ -6084,6 +6190,24 @@
       }
     ],
     "邂逅之钥": [
+      {
+        "id": 1151,
+        "title": "奥古斯特 燃星之舰",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261217/74199cdae0a257831e149235c5612fba.jpeg",
+        "portrait": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261217/3d619c1a08cdbdabe00b6361348fff1e.jpeg"
+      },
+      {
+        "id": 1152,
+        "title": "希露妲 启航指令",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261217/535fac4ea160fbfafec5c4e5f955476c.jpeg",
+        "portrait": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261217/93837b78f180f96190267d64acb3dde0.jpeg"
+      },
+      {
+        "id": 1153,
+        "title": "罗睺 寂夜边垣",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261217/8d5d0cdf1699ee1a9086d91a592bac1b.jpeg",
+        "portrait": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261217/e6cbfe33f517cece63a6548622f4d527.jpeg"
+      },
       {
         "id": 883,
         "title": "耶莱娜「一帘烟雨」",
