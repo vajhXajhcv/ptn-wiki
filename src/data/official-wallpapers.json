@@ -5645,8 +5645,14 @@
     ],
     "穹映星华": [
       {
+        "id": 1154,
+        "title": "玛格丽塔 新月圣谕",
+        "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261224/0571f35c7a6f4828331ce67f54bf6df9.jpeg",
+        "portrait": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20261224/63572975feb170f20c5f505d9fe05f25.jpeg"
+      },
+      {
         "id": 660,
-        "title": "耶莱娜·密荫之下",
+        "title": "耶莱娜 密荫之下",
         "landscape": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20260915/5d433999d9cba8b78f64d60d1f13688f.jpeg",
         "portrait": "https://static.aisnogames.com/aisnoweb/aisno/wqmtcn/material/20260915/f336a213a91bb7a639c6b32e933dd9e8.jpeg"
       },
